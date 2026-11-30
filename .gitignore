@@ -1,0 +1,13 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+backend/ecommerce.db
+backend/*.db-journal
+whatsapp_session.db
+*.log
+.DS_Store
